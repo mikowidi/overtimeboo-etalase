@@ -8,6 +8,11 @@ riwayatnya tidak dibaca sebagai jejak kerja harian.
 
 ---
 
+## v3.12 — belum tayang — **kartu drill CPNS**
+- Tiga kartu baru di lini CPNS: Drill TWK, TIU, TKP (100 soal, Rp10.000).
+  `url` masih kosong, jadi belum tampil. Isi dengan alamat listing Lynk,
+  lalu gabungkan ke `main`.
+
 ## v3.11 — 21 Desember 2026 — **jadwal dan passing grade resmi**
 - Timeline CPNS pakai tanggal resmi BKN: pendaftaran sampai 27 Des (diperpanjang
   hari ini), hasil administrasi 5–8 Jan, SKD 2–21 Feb, SKB 30 Mar–6 Apr.
