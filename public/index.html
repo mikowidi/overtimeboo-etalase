@@ -1044,7 +1044,7 @@ img, svg { display: block; }
     </div>
 
     <ol class="tl-rel" id="tl-rel" role="list" tabindex="0" aria-label="Tahapan seleksi, bisa digeser kiri kanan"></ol>
-    <p class="tl-nota" id="tl-nota">Jadwal rencana pemerintah per 26 November 2026 dan bisa berubah. Tanggal pastinya cek di sscasn.bkn.go.id.</p>
+    <p class="tl-nota" id="tl-nota">Jadwal dari BKN per 21 Desember 2026, sudah termasuk perpanjangan pendaftaran, dan masih bisa berubah. Tanggal pastinya cek di sscasn.bkn.go.id.</p>
     <div id="tl-habis"></div>
   </section>
 
@@ -1150,7 +1150,7 @@ img, svg { display: block; }
       <details class="faq-box">
         <summary>Passing grade yang dipakai yang mana?</summary>
         <div class="faq-answer">
-          <p>KepmenPANRB 321/2024: TWK 65, TIU 80, TKP 166. Susunan soal paketnya juga ikut aturan itu: TWK 30, TIU 35, TKP 45, 100 menit. Ambang khusus CPNS 2026 belum terbit waktu paketnya dirilis.</p>
+          <p>Passing grade resmi CPNS 2026 buat formasi umum (KepmenPANRB 674/2026): TWK 65, TIU 80, TKP 166, dan ketiganya harus lolos. Di PDF masih tertulis aturan 2024 karena paketnya jadi duluan, tapi angka dan susunan soalnya sama: TWK 30, TIU 35, TKP 45, 100 menit. Formasi khusus kayak cum laude atau disabilitas punya ambang sendiri, dan itu belum dihitung di simulasi.</p>
         </div>
       </details>
       <details class="faq-box">
@@ -1383,18 +1383,18 @@ document.querySelectorAll(".tab-chip").forEach(c => {
    PETA TAHAPAN
    ============================================================ */
 const TAHAPAN = [
-  /* CPNS 2026 (sumber: KemenPANRB via Kontan dan Liputan6, 25 Nov 2026). Tanggal
-     selain 27 Nov masih rencana; batas akhir tiap tahap diperkirakan. Status
-     tetap dihitung dari tanggal hari ini, jadi blok ini aman ditinggal. */
-  { id:"umum", no:"01", nama:"Pengumuman & buat akun SSCASN", label:"23\u201326 Nov", mulai:"2026-11-23", selesai:"2026-11-26",
-    diuji:"Formasi diumumkan, akun SSCASN dibuat." },
-  { id:"daftar", no:"02", nama:"Pendaftaran", label:"Mulai 27 Nov", mulai:"2026-11-27", selesai:"2026-12-06",
-    diuji:"Pilih formasi dan unggah berkas di SSCASN." },
-  { id:"adm", no:"03", nama:"Seleksi administrasi", label:"Desember", mulai:"2026-12-07", selesai:"2026-12-31",
-    diuji:"Berkas dan syarat jabatan." },
-  { id:"skd", no:"04", nama:"SKD (CAT)", label:"Jan\u2013Mar 2027", mulai:"2027-01-04", selesai:"2027-03-31",
+  /* CPNS 2026. Sumber: Surat Kepala BKN 7758/B-KS.04.01/SD/K/2026 (24 Nov), pendaftaran
+     diperpanjang lewat surat 9002 (21 Des). Tanggal SKD tidak ikut bergeser.
+     Status dihitung dari tanggal hari ini, jadi blok ini aman ditinggal. */
+  { id:"umum", no:"01", nama:"Pengumuman formasi", label:"25 Nov\u20139 Des 2026", mulai:"2026-11-25", selesai:"2026-12-09",
+    diuji:"Instansi mengumumkan formasi dan syaratnya." },
+  { id:"daftar", no:"02", nama:"Pendaftaran", label:"27 Nov\u201327 Des 2026", mulai:"2026-11-27", selesai:"2026-12-27",
+    diuji:"Pilih formasi dan unggah berkas di SSCASN. Batasnya diperpanjang dari 21 Des." },
+  { id:"adm", no:"03", nama:"Hasil administrasi", label:"5\u20138 Jan 2027", mulai:"2026-12-28", selesai:"2027-01-16",
+    diuji:"Masa sanggah 9\u201311 Jan, hasil akhirnya 14\u201316 Jan." },
+  { id:"skd", no:"04", nama:"SKD (CAT)", label:"2\u201321 Feb 2027", mulai:"2027-02-02", selesai:"2027-02-21",
     diuji:"TWK 30, TIU 35, TKP 45 soal dalam 100 menit." },
-  { id:"skb", no:"05", nama:"SKB", label:"Setelah lolos SKD", mulai:"2027-02-01", selesai:"2027-03-31",
+  { id:"skb", no:"05", nama:"SKB", label:"30 Mar\u20136 Apr 2027", mulai:"2027-03-30", selesai:"2027-04-12",
     diuji:"Materi sesuai jabatan, beda tiap instansi. Di luar cakupan paket kami." },
 ];
 

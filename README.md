@@ -317,31 +317,24 @@ banner masih berbunyi `TPD ~1 Sep · Tes teknis 2–20 Sep`, dua-duanya salah.
 Peta tahapan menutup lubang itu dengan **nggak pernah menyimpan status**. Yang
 ditulis cuma tanggal; label `Berlangsung` / `Berikutnya` / `Selesai` / `Nanti`
 dihitung dari tanggal hari ini tiap kali halaman dibuka (`statusTahap()`).
-Kalau semua tahap sudah lewat, seluruh blok ganti sendiri jadi kartu "angkatan
-41 sudah selesai" — jadwal basi nggak akan pernah tampil.
+Kalau semua tahap sudah lewat, seluruh blok ganti sendiri jadi kartu "Seleksi
+CPNS 2026 sudah selesai" — jadwal basi nggak akan pernah tampil.
 
 **Yang masih perlu diurus manusia:** isi array `TAHAPAN` di `index.html`.
 Itu satu-satunya tempat tanggal seleksi ditulis.
 
-**Jadwal PCPM BI angkatan 41 (rujukan resmi):**
+**Jadwal CPNS 2026 (Surat Kepala BKN 7758, pendaftaran diperpanjang surat 9002):**
 
 | Tahap | Pelaksanaan | id di `TAHAPAN` |
 |---|---|---|
-| Seleksi administrasi | Agustus 2026 | `adm` |
-| Seleksi Potensi Dasar | 5–6 Sep 2026 | `spd` |
-| Seleksi Pengetahuan Teknis (termasuk B. Inggris) | minggu ke-3 Sep 2026 | `teknis` |
-| Seleksi Psikologi | minggu ke-2 Okt 2026 | `psiko` |
-| Wawancara | akhir Okt 2026 | `wawancara` |
+| Pengumuman formasi | 25 Nov–9 Des 2026 | `umum` |
+| Pendaftaran | 27 Nov–27 Des 2026 | `daftar` |
+| Hasil administrasi, termasuk masa sanggah | 5–16 Jan 2027 | `adm` |
+| SKD | 2–21 Feb 2027 | `skd` |
+| SKB (CAT 30 Mar–6 Apr, non-CAT 3–12 Apr) | 30 Mar–12 Apr 2027 | `skb` |
 
-Tanggal `wawancara` **belum punya rujukan resmi** — angkanya perkiraan dari
-catatan kerja. Begitu pengumumannya keluar, betulkan `mulai`/`selesai`-nya.
-Kalau sebuah tanggal belum pasti, tulis rentang longgar di `label`
-("Minggu ke-3 Sep") dan isi `mulai`/`selesai` dengan perkiraan paling aman.
-
-Tahap yang produknya belum listing (`psiko`, `wawancara`) dibiarkan
-`produk:[]`. Kartunya otomatis jadi "materi lagi disiapin" + tombol preview
-gratis, bukan tombol mati. Begitu listingnya jadi, tempel slug Lynk-nya ke
-`produk` dan kartunya muncul sendiri.
+Kalau BKN menggeser jadwal lagi, ubah `label`, `mulai`, dan `selesai` di
+`TAHAPAN`, lalu tanggal "per ..." di `#tl-nota`.
 
 ### Kontras kartu tahapan
 

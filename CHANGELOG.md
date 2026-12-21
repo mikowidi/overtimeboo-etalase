@@ -8,6 +8,16 @@ riwayatnya tidak dibaca sebagai jejak kerja harian.
 
 ---
 
+## v3.11 — 21 Desember 2026 — **jadwal dan passing grade resmi**
+- Timeline CPNS pakai tanggal resmi BKN: pendaftaran sampai 27 Des (diperpanjang
+  hari ini), hasil administrasi 5–8 Jan, SKD 2–21 Feb, SKB 30 Mar–6 Apr.
+  Sebelumnya SKD ditulis "Jan–Mar 2027".
+- Passing grade: FAQ, `/tryout/`, dan `/simulasi/` sekarang merujuk KepmenPANRB
+  674/2026. Angkanya sama dengan 2024 (65/80/166), jadi perhitungan skor tidak
+  berubah. Kalimat "ambang CPNS 2026 belum terbit" dibuang.
+- FAQ menyebut PDF masih mencantumkan nomor aturan 2024, dan ambang formasi
+  khusus belum dihitung di simulasi.
+
 ## v3.10 — 26 November 2026 — **ilustrasi hero, halaman dipangkas**
 - Hero dapat ilustrasi tampilan simulasi CAT (timer, soal, pilihan, kisi nomor,
   skor per subtes dengan garis ambang). SVG inline, warnanya ambil dari token
