@@ -343,24 +343,14 @@ img, svg { display: block; }
   border: 0; cursor: pointer; text-decoration: none;
   transition: transform .2s, box-shadow .2s, background .2s;
 }
-/* --- Animasi tombol: dua gaya, mengikuti referensi ---
-   Gaya "Next"   -> SEMUA tombol kecuali checkout. Cirinya cincin cahaya di
-                    sekeliling tombol, dan ikonnya maju ke kanan.
-   Gaya "Submit" -> KHUSUS tombol checkout, di .theme-btn--buy di bawah.
-                    Pil padat: nol cincin cahaya, nol putar ikon. */
+/* Tombol teks saja, tanpa ikon panah (keputusan 21 Des 2026). Tombol biasa
+   dapat cincin cahaya saat disorot; tombol beli (.theme-btn--buy) tidak. */
 .theme-btn:hover {
   background: var(--primary-hover);
   transform: translateY(-2px);
   box-shadow: 0 0 0 3px rgba(var(--primary-rgb), 0.20),
               0 10px 26px rgba(var(--primary-rgb), 0.34);
 }
-.theme-btn i {
-  flex: none; width: 28px; height: 28px; border-radius: var(--r-pill);
-  background: var(--on-primary); color: var(--primary);
-  display: grid; place-items: center;
-  transition: transform .28s cubic-bezier(.22, 1, .36, 1);
-}
-.theme-btn:hover i { transform: translateX(4px); }
 
 .theme-btn--outline {
   background: transparent; color: var(--heading) !important;
@@ -371,12 +361,6 @@ img, svg { display: block; }
   border-color: var(--primary);
   color: var(--primary) !important;
   box-shadow: var(--sh-md);
-}
-.theme-btn--outline i {
-  background: var(--chip-fill); color: var(--heading);
-}
-.theme-btn--outline:hover i {
-  background: var(--primary); color: var(--on-primary); transform: translateY(2px);
 }
 
 .theme-btn--full { width: 100%; justify-content: center; }
@@ -401,16 +385,13 @@ img, svg { display: block; }
    dan kalau tombol beli ikut --primary dia jadi tidak terbedakan dari tautan
    navigasi biasa. Pembagian peran ini yang dijaga, bukan warnanya sendiri. */
 .theme-btn--buy { background: var(--buy); color: var(--on-buy) !important; }
-/* Gaya "Submit": pil padat. Nol cincin cahaya, ikonnya diam. Yang berubah cuma
-   warnanya menguat dan tombolnya terangkat sedikit. Sengaja dibedakan dari
-   tombol navigasi supaya aksi bayar terasa lebih tegas, bukan lebih ramai. */
+/* Pil padat tanpa cincin cahaya. Yang berubah cuma warnanya menguat dan
+   tombolnya terangkat sedikit, supaya aksi bayar terasa lebih tegas. */
 .theme-btn--buy:hover {
   background: var(--buy-2);
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(var(--buy-rgb), 0.30);
 }
-.theme-btn--buy i { background: var(--on-buy); color: var(--buy); }
-.theme-btn--buy:hover i { transform: none; }
 
 /* ---------- HEADER ---------- */
 .main-header {
@@ -446,7 +427,6 @@ img, svg { display: block; }
 
 @media(max-width: 640px) {
   .theme-btn { padding: 8px 16px; min-height: 42px; font-size: 0.92rem; }
-  .theme-btn i { width: 24px; height: 24px; }
 }
 /* Di bawah 400px, brand + CTA lynk.id + tombol tema butuh 350px sementara
    ruang yang ada cuma 284px, dan halamannya jadi bisa digeser mendatar. Yang
@@ -983,7 +963,7 @@ img, svg { display: block; }
       <a href="#katalog">Katalog</a>
       <a href="#cara">Cara pakai</a>
       <a href="#faq">FAQ</a>
-      <a class="theme-btn" href="https://lynk.id/overtimeboo" target="_blank" rel="noopener">lynk.id<i><svg width="13" height="13"><use href="#i-ext"/></svg></i></a>
+      <a class="theme-btn" href="https://lynk.id/overtimeboo" target="_blank" rel="noopener">lynk.id</a>
       <button class="tema-btn" id="tema-btn" type="button" aria-label="Ganti ke mode gelap">
         <svg class="ikon-terang" aria-hidden="true"><use href="#i-moon"/></svg>
         <svg class="ikon-gelap" aria-hidden="true"><use href="#i-sun"/></svg>
@@ -1007,8 +987,8 @@ img, svg { display: block; }
           <div class="hero-lead-row">
             <p>Kerjain tryout 110 soal format CAT, online, pakai timer 100 menit. Skor TWK, TIU, TKP langsung keluar, lengkap sama pembahasan dan materi yang perlu kamu latih.</p>
             <div class="hero-btns">
-              <a class="theme-btn" href="/tryout/"><i><svg width="15" height="15"><use href="#i-chev"/></svg></i><span>Coba 30 soal gratis</span></a>
-              <a class="theme-btn theme-btn--outline" href="#katalog" data-goto="cpns"><i><svg width="15" height="15"><use href="#i-down"/></svg></i><span>Lihat paket CPNS</span></a>
+              <a class="theme-btn" href="/tryout/"><span>Coba 30 soal gratis</span></a>
+              <a class="theme-btn theme-btn--outline" href="#katalog" data-goto="cpns"><span>Lihat paket CPNS</span></a>
             </div>
           </div>
         </div>
@@ -1190,7 +1170,7 @@ img, svg { display: block; }
   <div class="wrap">
     <section class="outro-card" aria-labelledby="h-outro">
       <h2 class="poster-h2" id="h-outro">Kerjain 30 soal gratis dulu sebelum beli paket</h2>
-      <a class="theme-btn theme-btn--buy" href="/tryout/"><i><svg width="15" height="15"><use href="#i-chev"/></svg></i><span>Coba tryout SKD gratis</span></a>
+      <a class="theme-btn theme-btn--buy" href="/tryout/"><span>Coba tryout SKD gratis</span></a>
       <p class="outro-sub">Format CAT, 27 menit. Skor per subtes, pembahasan tiap nomor, dan saran materi yang perlu dilatih langsung keluar. Nggak perlu daftar akun. Preview gratis PCPM BI dan Potensi Dasar juga ada di katalog.</p>
     </section>
   </div>
@@ -1210,7 +1190,7 @@ img, svg { display: block; }
         <a href="#katalog">Katalog</a>
         <a href="#cara">Cara pakai</a>
         <a href="#faq">FAQ</a>
-        <a class="theme-btn" href="https://lynk.id/overtimeboo" target="_blank" rel="noopener">lynk.id<i><svg width="13" height="13"><use href="#i-ext"/></svg></i></a>
+        <a class="theme-btn" href="https://lynk.id/overtimeboo" target="_blank" rel="noopener">lynk.id</a>
       </nav>
     </div>
     <div class="footer-divider"></div>
@@ -1228,9 +1208,6 @@ img, svg { display: block; }
 <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h6"/><path d="M9 13h6"/><path d="M9 17h4"/></symbol>
 <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
 <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 2.2a2 2 0 0 0-1.6 0L2.6 6.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8Z"/><path d="m6.1 11.5-3.5 1.6a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8l-3.5-1.6"/></symbol>
-<symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
-<symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
-<symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></symbol>
@@ -1310,7 +1287,7 @@ function kartu(p){
         <span class="price-val ${gratis ? "price-val--free" : ""}">${rp(p.harga)}</span>
       </div>
       <a class="theme-btn theme-btn--buy" href="${p.url}"${lokal ? "" : ' target="_blank" rel="noopener"'}>
-        <i>${svg(lokal ? "i-chev" : gratis ? "i-dl" : "i-ext", 14)}</i>
+        
         <span>${lokal ? "Kerjakan" : gratis ? "Download" : "Checkout"}</span>
         <span class="sr"> — ${esc(p.judul)}</span>
       </a>
@@ -1332,7 +1309,7 @@ function kartuLebar(p){
         ${p.hemat ? `<span class="wide-badge">${esc(p.hemat)}</span>` : ""}
       </div>
       <a class="theme-btn theme-btn--buy theme-btn--full" href="${p.url}" target="_blank" rel="noopener">
-        <i>${svg("i-ext", 16)}</i>
+        
         <span>Checkout</span>
         <span class="sr"> — ${esc(p.judul)}</span>
       </a>

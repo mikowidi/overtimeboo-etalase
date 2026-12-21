@@ -8,7 +8,11 @@ riwayatnya tidak dibaca sebagai jejak kerja harian.
 
 ---
 
-## v3.12 — belum tayang — **kartu drill CPNS**
+## v3.13 — 21 Desember 2026 — **tombol tanpa ikon panah**
+- Lingkaran panah di semua tombol dibuang. Tombol sekarang teks saja.
+
+## v3.12 — 21 Desember 2026 — **kartu drill CPNS, deploy otomatis**
+- Cloudflare tersambung ke repo ini: push ke `main` langsung tayang.
 - Tiga kartu baru di lini CPNS: Drill TWK, TIU, TKP (100 soal, Rp10.000).
   `url` masih kosong, jadi belum tampil. Isi dengan alamat listing Lynk,
   lalu gabungkan ke `main`.
