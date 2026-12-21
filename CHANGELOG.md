@@ -8,6 +8,9 @@ riwayatnya tidak dibaca sebagai jejak kerja harian.
 
 ---
 
+## v3.14 — 21 Desember 2026 — **tiga drill CPNS tayang**
+- Listing Drill TWK, TIU, TKP sudah terbit di Lynk, alamatnya diisi ke kartunya.
+
 ## v3.13 — 21 Desember 2026 — **tombol tanpa ikon panah**
 - Lingkaran panah di semua tombol dibuang. Tombol sekarang teks saja.
 
